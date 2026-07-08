@@ -1,209 +1,310 @@
-## 主要内容
-> #### Markdown*是什么*？
-> #### *谁*创造了它？
-> #### *为什么*要使用它？
-> #### *怎么*使用？
-> #### *谁*在用？
-> #### 尝试一下
+---
 
-## 正文
-### 1. Markdown*是什么*？
-**Markdown**是一种轻量级**标记语言**，它以纯文本形式(*易读、易写、易更改*)编写文档，并最终以HTML格式发布。    
-**Markdown**也可以理解为将以MARKDOWN语法编写的语言转换成HTML内容的工具。    
+## Main Content
 
-### 2. *谁*创造了它？
-它由[**Aaron Swartz**](http://www.aaronsw.com/)和**John Gruber**共同设计，**Aaron Swartz**就是那位于去年（*2013年1月11日*）自杀,有着**开挂**一般人生经历的程序员。维基百科对他的[介绍](http://zh.wikipedia.org/wiki/%E4%BA%9A%E4%BC%A6%C2%B7%E6%96%AF%E6%B2%83%E8%8C%A8)是：**软件工程师、作家、政治组织者、互联网活动家、维基百科人**。    
+> #### *What* is Markdown?
+> 
+> 
+> #### *Who* created it?
+> 
+> 
+> #### *Why* use it?
+> 
+> 
+> #### *How* to use it?
+> 
+> 
+> #### *Who* is using it?
+> 
+> 
+> #### Try it out
+> 
+> 
 
-他有着足以让你跪拜的人生经历：    
-+ **14岁**参与RSS 1.0规格标准的制订。     
-+ **2004**年入读**斯坦福**，之后退学。   
-+ **2005**年创建[Infogami](http://infogami.org/)，之后与[Reddit](http://www.reddit.com/)合并成为其合伙人。   
-+ **2010**年创立求进会（Demand Progress），积极参与禁止网络盗版法案（SOPA）活动，最终该提案被撤回。   
-+ **2011**年7月19日，因被控从MIT和JSTOR下载480万篇学术论文并以免费形式上传于网络被捕。     
-+ **2013**年1月自杀身亡。    
+## Body
 
-![Aaron Swartz](https://github.com/younghz/Markdown/raw/master/resource/Aaron_Swartz.jpg)
+### 1. *What* is Markdown?
 
-天才都有早逝的归途。
+**Markdown** is a lightweight **markup language**. It allows people to write documents in a plain text format (*easy to read, easy to write, and easy to modify*), which can eventually be published as HTML.
 
-### 3. *为什么*要使用它？
-+ 它是易读（看起来舒服）、易写（语法简单）、易更改**纯文本**。处处体现着**极简主义**的影子。
-+ 兼容HTML，可以转换为HTML格式发布。
-+ 跨平台使用。
-+ 越来越多的网站支持Markdown。
-+ 更方便清晰地组织你的电子邮件。（Markdown-here, Airmail）
-+ 摆脱Word（我不是认真的）。
+**Markdown** can also be understood as a tool that converts text written in Markdown syntax into HTML content.
 
-### 4. *怎么*使用？
-如果不算**扩展**，Markdown的语法绝对**简单**到让你爱不释手。
+### 2. *Who* created it?
 
-Markdown语法主要分为如下几大部分：
-**标题**，**段落**，**区块引用**，**代码区块**，**强调**，**列表**，**分割线**，**链接**，**图片**，**反斜杠 `\`**，**符号'`'**。
+It was co-designed by **[Aaron Swartz](http://www.aaronsw.com/)** and **John Gruber**. Aaron Swartz was the programmer who lived a **legendary, larger-than-life** journey before tragically passing away by suicide last year (*January 11, 2013*). Wikipedia introduces him as a **software engineer, writer, political organizer, Internet activist, and Wikipedian**.
 
-#### 4.1 标题
-两种形式：  
-1）使用`=`和`-`标记一级和二级标题。
-> 一级标题   
-> `=========`   
-> 二级标题    
+He had an incredibly awe-inspiring life journey:
+
+* **At age 14**, he co-authored the RSS 1.0 specification.
+* **In 2004**, he entered **Stanford University** but later dropped out.
+* **In 2005**, he founded [Infogami](http://infogami.org/), which later merged with [Reddit](http://www.reddit.com/), making him a co-founder.
+* **In 2010**, he founded Demand Progress, actively campaigning against the Stop Online Piracy Act (SOPA), which was ultimately withdrawn.
+* **In July 2011**, he was arrested after being accused of downloading 4.8 million academic articles from MIT and JSTOR to make them freely available on the internet.
+* **In January 2013**, he ended his own life.
+
+Geniuses often walk a path that cuts short too soon.
+
+### 3. *Why* use it?
+
+* It is **plain text** that is easy to read (looks clean), easy to write (simple syntax), and easy to modify. It reflects **minimalism** everywhere.
+* It is fully compatible with HTML and can be easily converted into HTML format for publishing.
+* Cross-platform availability.
+* An increasing number of websites natively support Markdown.
+* Helps organize your emails more cleanly and clearly (e.g., Markdown-here, Airmail).
+* Break free from Word (just kidding!).
+
+### 4. *How* to use it?
+
+Excluding its **extensions**, standard Markdown syntax is so **simple** that you will absolutely fall in love with it.
+
+The syntax is primarily divided into the following sections:
+**Headings**, **Paragraphs**, **Blockquotes**, **Code Blocks**, **Emphasis**, **Lists**, **Horizontal Rules**, **Links**, **Images**, **Backslash `\**`, and **Backtick `**.
+
+#### 4.1 Headings
+
+There are two formats available:
+
+1. Use `=` and `-` underlines to mark Level 1 and Level 2 headings.
+
+> Level 1 Heading
+> `=========`
+> Level 2 Heading
 > `---------`
 
-效果：
-> 一级标题   
-> =========   
-> 二级标题
-> ---------  
+Effect:
 
-2）使用`#`，可表示1-6级标题。
-> \# 一级标题   
-> \## 二级标题   
-> \### 三级标题   
-> \#### 四级标题   
-> \##### 五级标题   
-> \###### 六级标题    
+> # Level 1 Heading
+> 
+> 
+> ## Level 2 Heading
+> 
+> 
 
-效果：
-> # 一级标题   
-> ## 二级标题   
-> ### 三级标题   
-> #### 四级标题   
-> ##### 五级标题   
-> ###### 六级标题
+2. Use `#` symbols to represent Level 1–6 headings.
 
-#### 4.2 段落
-段落的前后要有空行，所谓的空行是指没有文字内容。若想在段内强制换行的方式是使用**两个以上**空格加上回车（引用中换行省略回车）。
+> # Level 1 Heading
+> ## Level 2 Heading
+> ### Level 3 Heading
+> #### Level 4 Heading
+> ##### Level 5 Heading
+> ###### Level 6 Heading
 
-#### 4.3 区块引用
-在段落的每行或者只在第一行使用符号`>`,还可使用多个嵌套引用，如：
-> \> 区块引用  
-> \>> 嵌套引用  
+Effect:
 
-效果：
-> 区块引用  
->> 嵌套引用
+> # Level 1 Heading
+> 
+> 
+> ## Level 2 Heading
+> 
+> 
+> ### Level 3 Heading
+> 
+> 
+> #### Level 4 Heading
+> 
+> 
+> ##### Level 5 Heading
+> 
+> 
+> ###### Level 6 Heading
+> 
+> 
 
-#### 4.4 代码区块
-代码区块的建立是在每行加上4个空格或者一个制表符（如同写代码一样）。如    
-普通段落：
+#### 4.2 Paragraphs
 
-void main()    
-{    
-    printf("Hello, Markdown.");    
-}    
+Paragraphs must be separated by empty lines. An empty line means a line containing no text content. If you want to force a line break within a paragraph, add **two or more spaces** at the end of the line and hit Enter (in blockquotes, the Enter key can sometimes be omitted depending on the parser).
 
-代码区块：
+#### 4.3 Blockquotes
 
-    void main()
-    {
-        printf("Hello, Markdown.");
-    }
+Place the `>` symbol at the beginning of each line, or just on the first line. You can also nest quotes using multiple symbols:
 
-**注意**:需要和普通段落之间存在空行。
+> > Blockquote
+> >> Nested blockquote
 
-#### 4.5 强调
-在强调内容两侧分别加上`*`或者`_`，如：
-> \*斜体\*，\_斜体\_    
-> \*\*粗体\*\*，\_\_粗体\_\_
+Effect:
 
-效果：
-> *斜体*，_斜体_    
-> **粗体**，__粗体__
+> Blockquote
+> > Nested blockquote
+> 
+> 
 
-#### 4.6 列表
-使用`·`、`+`、或`-`标记无序列表，如：
-> \-（+\*） 第一项
-> \-（+\*） 第二项
-> \- （+\*）第三项
+#### 4.4 Code Blocks
 
-**注意**：标记后面最少有一个_空格_或_制表符_。若不在引用区块中，必须和前方段落之间存在空行。
+To create a code block, indent every line of the block by 4 spaces or 1 tab (just like writing code). For example:
 
-效果：
-> + 第一项
-> + 第二项
-> + 第三项
+Regular paragraph:
 
-有序列表的标记方式是将上述的符号换成数字,并辅以`.`，如：
-> 1 . 第一项   
-> 2 . 第二项    
-> 3 . 第三项    
+void main()
 
-效果：
-> 1. 第一项
-> 2. 第二项
-> 3. 第三项
+{
 
-#### 4.7 分割线
-分割线最常使用就是三个或以上`*`，还可以使用`-`和`_`。
+printf("Hello, Markdown.");
 
-#### 4.8 链接
-链接可以由两种形式生成：**行内式**和**参考式**。    
-**行内式**：
-> \[younghz的Markdown库\]\(https:://github.com/younghz/Markdown "Markdown"\)。
+}
 
-效果：
-> [younghz的Markdown库](https:://github.com/younghz/Markdown "Markdown")。
+Code block:
 
-**参考式**：
-> \[younghz的Markdown库1\]\[1\]    
-> \[younghz的Markdown库2\]\[2\]    
-> \[1\]:https:://github.com/younghz/Markdown "Markdown"    
-> \[2\]:https:://github.com/younghz/Markdown "Markdown"    
+```
+void main()
+{
+    printf("Hello, Markdown.");
+}
 
-效果：
-> [younghz的Markdown库1][1]    
-> [younghz的Markdown库2][2]
+```
 
-[1]: https:://github.com/younghz/Markdown "Markdown"
-[2]: https:://github.com/younghz/Markdown "Markdown"
+**Note**: An empty line is required between the regular paragraph and the code block.
 
-**注意**：上述的`[1]:https:://github.com/younghz/Markdown "Markdown"`不出现在区块中。
+#### 4.5 Emphasis
 
-#### 4.9 图片
-添加图片的形式和链接相似，只需在链接的基础上前方加一个`！`。
-#### 4.10 反斜杠`\`
-相当于**反转义**作用。使符号成为普通符号。
-#### 4.11 符号'`'
-起到标记作用。如：
->\`ctrl+a\`
+Wrap your text with a single `*` or `_` for italics, and double `` or `__` for bold:
 
-效果：
->`ctrl+a`    
+> *Italics*, _Italics_
+> **Bold**, __Bold__
 
-#### 5. *谁*在用？
-Markdown的使用者：
-+ GitHub
-+ 简书
-+ Stack Overflow
-+ Apollo
-+ Moodle
-+ Reddit
-+ 等等
+Effect:
 
-#### 6. 尝试一下
-+ **Chrome**下的插件诸如`stackedit`与`markdown-here`等非常方便，也不用担心平台受限。
-+ **在线**的dillinger.io评价也不错   
-+ **Windowns**下的MarkdownPad也用过，不过免费版的体验不是很好。    
-+ **Mac**下的Mou是国人贡献的，口碑很好。
-+ **Linux**下的ReText不错。    
+> *Italics*, *Italics*
+> **Bold**, **Bold**
 
-**当然，最终境界永远都是笔下是语法，心中格式化 :)。**
+#### 4.6 Lists
 
-****
-**注意**：不同的Markdown解释器或工具对相应语法（扩展语法）的解释效果不尽相同，具体可参见工具的使用说明。
-虽然有人想出面搞一个所谓的标准化的Markdown，[没想到还惹怒了健在的创始人John Gruber]
-(http://blog.codinghorror.com/standard-markdown-is-now-common-markdown/ )。
-****
-以上基本是所有traditonal markdown的语法。
+Use `*`, `+`, or `-` to create unordered lists:
 
-### 其它：
-列表的使用(非traditonal markdown)：
+> - (+ *) Item 1
+> - (+ *) Item 2
+> - (+ *) Item 3
 
-用`|`表示表格纵向边界，表头和表内容用`-`隔开，并可用`:`进行对齐设置，两边都有`:`则表示居中，若不加`:`则默认左对齐。
+**Note**: The marker must be followed by at least one *space* or *tab*. If it is not inside a blockquote, an empty line is required before the list starts.
 
-|代码库                              |链接                                |
-|:------------------------------------:|------------------------------------|
-|MarkDown                              |[https://github.com/younghz/Markdown](https://github.com/younghz/Markdown "Markdown")|
-|MarkDownCopy                              |[https://github.com/younghz/Markdown](https://github.com/younghz/Markdown "Markdown")|
+Effect:
 
+> * Item 1
+> * Item 2
+> * Item 3
+> 
+> 
 
-关于其它扩展语法可参见具体工具的使用说明。
+For ordered lists, replace the bullet symbols with numbers followed by a `.`:
+
+> 1 . Item 1
+> 2 . Item 2
+> 3 . Item 3
+
+Effect:
+
+> 1. Item 1
+> 2. Item 2
+> 3. Item 3
+> 
+> 
+
+#### 4.7 Horizontal Rules
+
+A horizontal rule is most commonly created using three or more asterisks `*`. You can also use hyphens `-` or underscores `_`.
+
+#### 4.8 Links
+
+Links can be generated in two ways: **Inline** and **Reference**.
+
+**Inline Style**:
+
+> $$younghz's Markdown Repository$$
+> 
+> 
+> $https:://github.com/younghz/Markdown "Markdown"$.
+
+Effect:
+
+> [younghz's Markdown Repository](https://www.google.com/search?q=https:://github.com/younghz/Markdown).
+
+**Reference Style**:
+
+> $$younghz's Markdown Repository 1$$
+> 
+> 
+> $$1$$
+> 
+> 
+> $$younghz's Markdown Repository 2$$
+> 
+> 
+> $$2$$
+> 
+> 
+> $$1$$
+> 
+> 
+> :https:://[github.com/younghz/Markdown](https://github.com/younghz/Markdown) "Markdown"
+> $$2$$
+> 
+> 
+> :https:://[github.com/younghz/Markdown](https://github.com/younghz/Markdown) "Markdown"
+
+Effect:
+
+> [younghz's Markdown Repository 1](https://www.google.com/search?q=https%3A%3A%2F%2F%5Bgithub.com%2Fyounghz%2FMarkdown%5D%28https%3A%2F%2Fgithub.com%2Fyounghz%2FMarkdown%29)
+> [younghz's Markdown Repository 2](https://www.google.com/search?q=https:://github.com/younghz/Markdown)
+
+**Note**: The definition block like `[1]:https:://github.com/younghz/Markdown "Markdown"` will not visible in the rendered layout.
+
+#### 4.9 Images
+
+Adding an image is very similar to adding a link; you simply add an exclamation mark `!` right before the link syntax.
+
+#### 4.10 Backslash `\`
+
+Serves as an **escape character**. It allows you to display markdown-formatting characters as literal text symbols.
+
+#### 4.11 Backtick `
+
+Used for inline code highlights. For example:
+
+> `ctrl+a`
+
+Effect:
+
+> `ctrl+a`
+
+#### 5. *Who* is using it?
+
+Markdown users include:
+
+* GitHub
+* Jianshu
+* Stack Overflow
+* Apollo
+* Moodle
+* Reddit
+* And many more...
+
+#### 6. Try it out
+
+* **Chrome** extensions like `stackedit` and `markdown-here` are incredibly convenient, removing cross-platform barriers.
+* **Online** editor dillinger.io is highly rated.
+* **Windows** tool MarkdownPad works, though the free version offers a limited experience.
+* **Mac** tool Mou, contributed by a Chinese developer, has a solid reputation.
+* **Linux** tool ReText performs quite well.
+
+**Ultimately, the highest mastery is when the syntax flows naturally beneath your pen, and the formatting renders effortlessly in your mind :).**
+
+---
+
+**Note**: Different Markdown parsers or tools may interpret syntax extensions slightly differently. Please refer to your specific tool's documentation for exact details.
+Although some tried to step up and create a standardized version of Markdown, [it unexpectedly ended up frustrating the living founder, John Gruber](http://blog.codinghorror.com/standard-markdown-is-now-common-markdown/).
+
+---
+
+The above covers almost all traditional Markdown syntax.
+
+### Other Syntax:
+
+Tables (An extended, non-traditional Markdown syntax feature):
+
+Use `|` to represent vertical grid boundaries. Separate the header from the content using dashes `-`. You can use colons `:` for cell alignment: placing colons on both sides `|:---:|` centers the text, while omitting colons defaults to left alignment.
+
+| Repository | Link |
+| --- | --- |
+| MarkDown | [https://github.com/younghz/Markdown](https://github.com/younghz/Markdown) |
+| MarkDownCopy | [https://github.com/younghz/Markdown](https://github.com/younghz/Markdown) |
+
+For other extended syntax rules, please refer to the documentation of your specific Markdown editor or tool.
